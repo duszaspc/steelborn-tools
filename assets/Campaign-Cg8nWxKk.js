@@ -1,4 +1,4 @@
-import{e as r,p as h,s as A,h as L,T as I,r as T,f as D,u as l,a as n,L as _,b as u,c as y,d as b,g as p}from"./index-CABTDO1N.js";const W=`EnemyID,ATK,HP,DEF,AGL,StunChance,CritChance,ComboChance,DodgeChance,CAtkChance,LifestealRate,StunRes,CritRes,ComboRes,DodgeRes,CAtkRes,LifestealRes,TrackSkin,BodySkin,WeaponSkin,Mount\r
+import{e as r,p as h,s as A,h as L,T as I,r as T,f as D,u as l,a as n,L as _,b as u,c as y,d as b,g as p}from"./index-F3z786yL.js";const W=`EnemyID,ATK,HP,DEF,AGL,StunChance,CritChance,ComboChance,DodgeChance,CAtkChance,LifestealRate,StunRes,CritRes,ComboRes,DodgeRes,CAtkRes,LifestealRes,TrackSkin,BodySkin,WeaponSkin,Mount\r
 Enemy_1_1,12,70,0,100,0,0,0,0,0,0,0,0,0,0,0,0,None,None,None,MountNone\r
 Enemy_1_2,20,100,3,120,0,0,0,0,0,0,0,0,0,0,0,0,None,None,None,MountNone\r
 Enemy_1_3,35,140,8,140,0,0,0,0,0,0,0,0,0,0,0,0,None,None,None,MountNone\r
